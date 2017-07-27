@@ -12,6 +12,10 @@ Extends the XNAT user with additional attributes. Here used to indicate whether 
 ### DownloadWholeProject
 This is used to download a whole project via a pre-packaged file, either via https or torrent.
 
+This plugin needs an additional folder in the xnat home directory. Apart from the standard folders, there will be now a 'downloads' folder as well. If you use Ansible to deploy a dev environment, this will be done for you by the playbook. 
+
+Inside the downloads folder, you will need to create subfolders with Project IDs as the name. Inside those you can put <ProjectID>.torrent and <ProjectID>.tar.gz files, that will then be available for download in the respective projects.
+
 ### Frontend
 Frontend modifications specifically for the developing Human Connectome Project
 
