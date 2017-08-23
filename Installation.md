@@ -13,3 +13,7 @@ in order to build the plugin. The resulting .jar files will be located under ./b
 * Simply copy the plugin (not the _beans_ file) .jar into your XNAT plugins directory, most likely under /data/xnat/home/plugins.
 
 * Restart _tomcat7_
+
+## Troubleshooting
+
+* If tomcat fails to restart => reinstall it (`apt reinstall tomcat7`)
